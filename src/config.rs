@@ -113,8 +113,10 @@ const CHARS: &[char] = &[
     'm', 'n', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z',
 ];
 
-pub const RENDEZVOUS_SERVERS: &[&str] = &["rs-ny.rustdesk.com"];
-pub const RS_PUB_KEY: &str = "OeVuKk5nlHiXp+APNn0Y3pC1Iwpwn44JGqrQCsWqmBw=";
+// RemoteDrack (Sitelco / Servidrack): servidor propio hbbs+hbbr en la VM remoto41.
+// La llave es la publica del servidor, no es un secreto.
+pub const RENDEZVOUS_SERVERS: &[&str] = &["remoto.servidrack.cl"];
+pub const RS_PUB_KEY: &str = "WYFBSFk8oXdL1+HEzLllH6flf8O2v6+hCCecBX5jZfs=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
 pub const RELAY_PORT: i32 = 21117;
