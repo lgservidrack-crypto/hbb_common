@@ -2929,6 +2929,10 @@ pub fn is_incoming_only() -> bool {
 
 #[inline]
 pub fn is_outgoing_only() -> bool {
+    // RemoteDrack: la app de Android es SOLO VISOR. Nunca recibe conexiones.
+    if cfg!(target_os = "android") {
+        return true;
+    }
     HARD_SETTINGS
         .read()
         .unwrap()
